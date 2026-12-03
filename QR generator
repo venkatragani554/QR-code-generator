@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>QR Code Generator</h1>
+        <p class="subtitle">Generate your own QR code instantly</p>
+
+        <div class="input-section">
+            <label for="qrText">Enter text or URL</label>
+            <textarea id="qrText"
+                placeholder="Enter your text or website URL..."></textarea>
+
+            <button id="generateBtn" onclick="generateQR()">
+                Generate QR Code
+            </button>
+        </div>
+
+        <div class="result-section">
+            <h2>Your QR Code</h2>
+
+            <div id="qrcode">
+                <p class="placeholder">Your QR code will appear here</p>
+            </div>
+
+            <button id="downloadBtn" onclick="downloadQR()" disabled>
+                Download QR Code
+            </button>
+
+            <button class="clear-btn" onclick="clearQR()">
+                Clear
+            </button>
+        </div>
+
+        <footer>
+            <p>Created using HTML, CSS and JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
